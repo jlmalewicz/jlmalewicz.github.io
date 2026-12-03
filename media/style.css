@@ -1,0 +1,467 @@
+@import  url('https://fonts.googleapis.com/css2?family=Bahiana&family=Barriecito&family=Barrio&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+/*  FONTS */
+
+.barrio-regular {
+  font-family: "Barrio", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.bahiana-regular {
+  font-family: "Bahiana", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barriecito-regular {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.source-sans-3 {
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+/* Definition */
+:root {
+  /* --primary-color: rgb(220, 216, 210); */
+  --primary-color: rgb(255, 255, 255);
+  --background-color: rgb(242, 245, 243);
+  --contrast-color: rgb(38, 37, 36);
+  --accent-color: rgb(101, 87, 65);
+  --heading-font: "Barrio";
+  --subheading-font: "Barriecito";
+  --body-font: "Source Sans 3"
+
+
+  /* --main-padding: 20px; */
+}
+
+/* COLORS */
+
+body {
+    background-color: var(--background-color);
+}
+
+
+
+/* TEXT */
+
+h1, h2 {
+  font-family: "Barrio";
+}
+
+h3, h4 {
+    font-family: "Bahiana"; 
+    letter-spacing: 0.1em;
+    font-size: 18pt;
+    font-kerning: auto;
+}
+
+body, div, text {
+    font-family: 'Source Sans 3'; 
+    font-weight: 300;
+}
+
+input, label, select, option {
+  font-family: "Bahiana";
+}
+
+/* NAV BUTTONS */
+
+a.big_landing_page_button:link, a.big_landing_page_button:visited {
+  font-family: "Bahiana";
+  font-weight: 400; 
+  letter-spacing: 0.1em;
+  font-size: 18pt;
+  background-color: none;
+  color: black;
+  padding: 5px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border: 1.5px solid black;
+}
+
+
+a.small_landing_page_button:link, a.small_landing_page_button:visited, button.small_landing_page {
+  font-family: "Bahiana";
+  font-weight: 400; 
+  letter-spacing: 0.1em;
+  font-size: 16pt;
+  background-color: none;
+  color: rgb(43, 43, 43);
+  padding: 5px 25px;
+  text-align: center;
+  text-decoration: underline;
+  display: inline-block;
+}
+
+
+.hover-text {
+  z-index: 1000;
+  opacity: 0;
+}
+
+/* SVG BUTTONS */
+
+.svg-a:hover {
+  fill: rgb(234, 231, 231);
+  filter: drop-shadow(5px 5px 10px #949292);
+}
+
+
+.svg-a:hover .hover-text {
+  opacity: 1;
+  font-family: "Barriecito";
+  filter: drop-shadow(5px 5px 10px #414040);
+  font-size: 3em;
+  z-index: 1000;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  height: 100%; /* Full height */
+  width: 200px; /* Set a specific width */
+  position: fixed; /* Fix the position on the screen */
+  z-index: 2; /* Stay on top of other elements */
+  top: 0; /* Position at the top */
+  left: 0; /* Position at the left */
+  background-color: var(--background-color);
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 20px;
+  filter: drop-shadow(5px 5px 10px #797676);
+  justify-content: center;
+  text-align: center;
+}
+
+
+.sidebar a:hover {
+  color: #f1f1f1;
+}
+
+/* BLOCKS of TEXT */
+
+.main-content {
+  margin-left: 160px; /* Same as the width of the sidebar, so content doesn't overlap */
+  padding: 1px 16px;
+  height: 1000px; /* Add height for demonstration of scrolling */
+}
+
+
+.section {
+  max-width: 860px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-title {
+  font-family: "Barrio";
+  font-size: 0.72rem;
+  margin-left: 10em;
+}
+
+.section-title#collection-title {
+  position: sticky; 
+  top: 0; 
+  z-index: 1;
+  background-color: var(--background-color);
+  filter: drop-shadow(5px 5px 10px #797676);
+  padding: 0px 0px;
+}
+
+/* SHELVES */
+
+.book-shelf {
+  display:grid; 
+  /* justify-content: space-between" */
+  grid-template-columns: repeat(4, 1fr); /* Creates 4 equal columns */
+  gap: 2em;
+  margin-left: 5em;
+  margin-right: 5em;
+}
+
+.log-shelf {
+  display: grid; 
+  /* justify-content: space-between; */
+  /* width: 700pt; */
+  /* height: 10000pt; */
+  grid-template-columns: 150pt 30pt 150pt; 
+  /* grid-template-columns: repeat(4, 10fr 1fr 1fr 10fr); */
+  grid-template-rows: repeat(10pt 145pt 10pt 145pt 10pt);
+  /* grid-template-rows: repeat(6, 5fr 20fr 5fr 20fr 5fr 20fr); */
+  /* gap: 2em; */
+  margin-left: 5em;
+  margin-right: 5em;
+  border:3pt solid red;
+}
+/* <img src=${b.Image} alt="${b.Title}" class="book-image" id="log-book-image">
+        </div> */
+
+.author-shelf {
+  display:grid; 
+  /* justify-content: space-between; */
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 2em;
+  margin-left: 5em;
+  margin-right: 5em;
+}
+
+
+
+.book-image#log-book-image {
+    width: 100pt; 
+    height: 145pt;
+    /* object-fit:fill;  */
+    filter: drop-shadow(5px 5px 10px #797676);
+    font-family: 'Source Sans 3'; 
+    font-weight: 400;
+    font-size: 10pt;
+    display: flex;
+}
+
+/* image container */
+
+.image-container {
+  display: inline-block; 
+  position: relative;
+}
+
+/* Show the text when the container is hovered over */
+.image-container:hover .overlay {
+  opacity: 1;
+  transition: opacity 0.5s ease; 
+}
+
+
+      /* log */
+
+.image-container#log-image-container {
+  display: flex;
+  border: 2pt solid blue;
+}
+
+.image-container#log-image-container:nth-child(2n+1) {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 4n+3;
+  grid-row-end: 34n;
+  justify-content: right;
+  z-index: n; border: 3pt dashed green}
+
+.image-container#log-image-container:nth-child(2n+2) {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 2+4n;
+  grid-row-end:  4n;
+  justify-content: left;
+  z-index: n+1; border: 3pt dashed purple}
+
+.image-container:hover .book-image {
+  display: flex;
+  transition: opacity 0.5s ease; 
+  filter: none;
+  backdrop-filter: blur(0.5em);
+  box-shadow: 
+    inset 0 0.01em 0 rgba(255, 255, 255, 0.5),
+    inset 0 -0.01em 0 rgba(255, 255, 255, 0.4),
+    inset 0 0 1.5em 1.5em rgba(255, 255, 255, 0.3),
+    inset 0 0 0 10em rgba(0, 0, 0, 0.676);
+} 
+
+      /* book */
+
+.image-container#book-image-container:hover .overlay-text#overlay-title {
+  opacity: 1;
+  display: flex;
+  justify-content:center;
+  text-align: center;
+  align-items: center;
+  transition: opacity 0.5s ease; 
+  font-family: "Barriecito";
+  font-weight: 300;
+}
+
+.image-container#book-image-container:hover .overlay-text#overlay-author {
+  opacity: 1;
+  display: flex;
+  justify-content:center;
+  text-align: center;
+  align-items: end;
+  transition: opacity 0.5s ease; 
+  font-family: "Barrio";
+}
+
+
+      /* author */
+
+
+.image-container#author-image-container:hover .author-image {
+  display: flex;
+  transition: opacity 0.5s ease; 
+  filter: none;
+} 
+
+
+.image-container#author-image-container:hover .overlay#overlay-author {
+  opacity: 1;
+  display: flex;
+  transition: opacity 0.5s ease; 
+  filter: none;
+  /* backdrop-filter: blur(0.5em); */
+  box-shadow: 
+    inset 0 3em 1em 0em rgba(0, 0, 0, 0.676);
+} 
+
+      /* cd */
+
+.image-container#cd-image-container {
+  width: 100pt; 
+  height: 100pt;
+  border-radius: 2pt;
+  cursor:pointer;
+}
+
+
+/* overlay */
+
+.overlay {
+  /* Positions the text over the image */
+  position: absolute;
+  /* -webkit-text-stroke: 0.01em black;  */
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* Centers the text within the container (optional) */
+  /* display:flex;
+  justify-content:center;
+  text-align: center;
+  align-items: center; */
+  color:white;
+  width: 120pt; /* Desired width of the cropped area */
+  height: 180pt;
+  /* Initially hide the text using opacity (better for transitions) */
+  opacity: 0;
+  backdrop-filter: blur(0.5em);
+  /* Smooth transition effect */
+  transition: opacity 0.5s ease; 
+  box-shadow: 
+    /* 0 8em 3em rgba(0, 0, 0, 0.6), */
+    inset 0 0.01em 0 rgba(255, 255, 255, 0.5),
+    inset 0 -0.01em 0 rgba(255, 255, 255, 0.4),
+    inset 0 0 1.5em 1.5em rgba(255, 255, 255, 0.3),
+    inset 0 0 0 10em rgba(70, 70, 70, 0.4);
+}
+
+
+.overlay#overlay-author {
+  /* Positions the text over the image */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  backdrop-filter: none;
+  width: 120pt;
+  height: 120pt;
+  opacity: 0;
+}
+
+.overlay-text {
+  opacity: 0;
+  position: absolute;
+  color:white;
+  top: 5%;
+  bottom: 5%;
+  left: 5%;
+  right: 5%;
+  font-weight: 300;
+}
+
+
+
+/* images */
+
+.book-image {
+    width: 120pt; /* Desired width of the cropped area */
+    height: 180pt; /* Desired height of the cropped area */
+    object-fit:fill; /* Crops the image to fit the container while maintaining aspect ratio */
+    object-position: center; /* Centers the focal point (default: 50% 50%) */
+    filter: drop-shadow(5px 5px 10px #797676);
+    font-family: 'Source Sans 3'; 
+    font-weight: 400;
+    font-size: 10pt;
+}
+
+.author-image {
+    width: 120pt; /* Desired width of the cropped area */
+    height: 120pt; /* Desired height of the cropped area */
+    object-fit:cover; /* Crops the image to fit the container while maintaining aspect ratio */
+    object-position: center; /* Centers the focal point (default: 50% 50%) */
+    filter: drop-shadow(5px 5px 10px #797676);
+}
+
+
+
+.image-container#cd-image-container:active::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 2pt;
+  /* Example: Inset shadow darkens the inner edges */
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.6); 
+  pointer-events: none; /* Allows users to still right-click or drag the image */
+}
+
+/* #cd-image-container:active {
+   box-shadow: inset 1em 1em 1em rgba(0, 0, 0, 0.676);
+} */
+
+#info-popup { 
+  display: none; 
+}
+
+#info-popup.visible { 
+  display: block; 
+  position: fixed;
+  top: 20%;
+  left: 30%;
+  transform: scale(1); 
+  /* z-index: 200; */
+  /* backdrop-filter: blur(5em); */
+  /* filter: drop-shadow(7em 0em 2em rgb(172, 170, 170));  */
+}
+
+#popup-image {
+    width: 300pt; 
+    height: 300pt; 
+    filter: drop-shadow(5px 5px 10px #343333);
+    z-index: 1;
+    border-radius: 5pt;
+}
+
+
+
+
+
+#popup-text {
+  position: fixed;
+  justify-content: left;
+  align-content: center;
+  font-family: "Source Sans 3";
+    top: 25%;
+    left: 105%;
+    z-index: 10;
+    font-size: 12pt;
+    width: 100pt;
+    color: var(--primary-color)
+}

@@ -1,10 +1,87 @@
-/* @import url('https://fonts.googleapis.com/css2?family=Playwrite+FR+Trad+Guides&family=Reenie+Beanie&display=swap'); */
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+FR+Trad:wght@100..400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single&display=swap');
-/* @import url('https://fonts.googleapis.com/css2?family=Jim+Nightshade&family=Special+Elite%family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap'); */
-@import url('https://fonts.googleapis.com/css2?family=Philosopher&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single&family=Gloria+Hallelujah&family=Philosopher&family=Special+Elite&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&display=swap');
+
+/* -------------------------------------------- */
+/*                 FONTS                        */
+/* -------------------------------------------- */
+
+.playwrite-fr-trad-title {
+  font-family: "Playwrite FR Trad", cursive;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.bitcount-single-title {
+  font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.special-elite-regular {
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jim-nightshade-regular {
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.philosopher-regular {
+  font-family: "Philosopher", sans-serif;
+  /* font-weight: 400; */
+  font-style: normal;
+}
+
+.tilt-neon {
+  font-family: "Tilt Neon", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "XROT" 0,
+    "YROT" 0;
+}
+
+.gloria-hallelujah-regular {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.im-fell-english-regular {
+  font-family: "IM Fell English", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.im-fell-english-regular-italic {
+  font-family: "IM Fell English", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.im-fell-english-sc-regular {
+  font-family: "IM Fell English SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+/* containers */
 
 .container {
     display:flex;
@@ -24,10 +101,11 @@
 }
 
 
-
 img.shadow {
   filter: drop-shadow(5px 5px 10px #000000);
 }
+
+
 
 /* neon stuff */
 
@@ -55,6 +133,9 @@ div.neon-container {
       0 0 64px #ff0000,
       0 0 72px #ff0000;
 }
+
+
+
 
 
 /* Flickering animation */
@@ -280,42 +361,7 @@ ol li::marker {
   margin: auto; /* Add some vertical spacing */
 }
 
-.playwrite-fr-trad-title {
-  font-family: "Playwrite FR Trad", cursive;
-  font-optical-sizing: auto;
-  font-weight: 100;
-  font-style: normal;
-}
 
-.bitcount-single-title {
-  font-family: "Bitcount Single", system-ui;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings:
-    "slnt" 0,
-    "CRSV" 0.5,
-    "ELSH" 0,
-    "ELXP" 0;
-}
-
-.special-elite-regular {
-  font-family: "Special Elite", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.jim-nightshade-regular {
-  font-family: "Jim Nightshade", cursive;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.philosopher-regular {
-  font-family: "Philosopher", sans-serif;
-  /* font-weight: 400; */
-  font-style: normal;
-}
 
 
 
@@ -339,22 +385,14 @@ h5 {
 }
 
 
-.tilt-neon {
-  font-family: "Tilt Neon", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings:
-    "XROT" 0,
-    "YROT" 0;
-}
+
 
 /* .futuristic {
   font-family: 'Bitcount Single';
 } */
 
 body, div, text {
-    font-family: Spectral; 
+    font-family: 'Spectral'; 
     font-weight: 300;
 }
 

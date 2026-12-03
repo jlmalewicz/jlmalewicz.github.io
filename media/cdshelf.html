@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mediastyle.css">
+    <title> bookshelf </title>
+</head> 
+
+<body style="margin-left:10em">
+
+<div class="sidebar">
+  <div id="menu-etagere"></div>
+  <br>
+
+  <label for="sortby">Sort by:</label>
+  <select name="sortby" id="sortby">
+    <option value="artist">Artist</option>
+    <option value="album">Album</option>
+    <option value="year">Year</option>
+    <option value="genre">Genre</option>
+  </select>
+
+  <br>
+
+  <label for="search-artist">Search for artist:</label>
+  <input title="artist" type="search" id="search-artist">
+
+  <br>
+
+  <label for="search-album">Search for title:</label>
+  <input title="album" type="search" id="search-album">
+
+  <br>
+
+  <button class="small_landing_page" onclick=main()> Sort or Search </button>
+</div>
+
+<!-- BOOKSHELF -->
+<div class="section-title">
+  <h1>my cd shelf</h1>
+  <p style="font-family: 'Barriecito'">sorry to disappoint, still in construction! <br> note to self: put icon to mark the albums sourced from the internet archive rather than actual CDs I own (+ include the info at the bottom of the pop-up?)</p>
+</div>
+
+<div class="section" id="section-bookshelf"></div>
+
+
+</body>
+
+<script>
+
+ fetch('img/menu-etagere.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('menu-etagere').innerHTML = data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+
+  // Listen for keydown events across the entire webpage
+document.addEventListener('keydown', function(event) {
+    // verify that the button press event was 'Escape'
+    if (event.key === 'Escape' || event.key === 'Esc') {
+        // find the button by ID
+        const button = document.getElementById('X');
+        // click the button
+        button.click();
+    }
+});
+
+function sortCDshelf() {
+  const selected = document.getElementById("sortby").value;
+  if (selected === "artist") return "Artist, sorted";
+  if (selected === "album") return "Album";
+  if (selected === "year") return "Year";
+  if (selected === "genre") return "Genre";
+}
+
+function parseURL() {
+  const urlParams = new URLSearchParams(window.location.search);
+  if (urlParams.has("artist")) {
+    const selectedArtist = document.getElementById("search-artist");
+    selectedArtist.value = urlParams.get("artist");
+  }
+}
+
+function searchArtist() {
+  const selected = document.getElementById("search-artist").value;
+  if (selected === "") {
+    return "null";
+  }
+  else {
+    return selected.toLowerCase();
+  }
+}
+
+function searchAlbum() {
+  const selected = document.getElementById("search-album").value;
+  if (selected === "") {
+    return "null";
+  }
+  else {
+    return selected.toLowerCase();
+  }
+}
+
+function escStr(str) {
+  return str.replace(/'/g, "\\'");
+}
+
+function renderCDshelf(books) {
+  
+  parseURL();
+  const sortShelf = sortCDshelf();
+  const search4Artist = searchArtist();
+  const search4Album = searchAlbum();
+
+  let shelf = books.sort((a,b) => a[sortShelf].localeCompare(b[sortShelf]));
+
+  if (search4Artist != "null") {
+     shelf = shelf.filter(b => b["Artist"].toLowerCase().includes(search4Artist))
+  }
+  if (search4Album != "null") {
+     shelf = shelf.filter(b => b["Album"].toLowerCase().includes(search4Album))
+  }
+
+
+  const el = document.getElementById("section-bookshelf");
+
+  el.innerHTML = `
+    ${shelf.length === 0 ? "<p>No books on the shelf.</p>" : `
+      <div class="book-shelf">
+        ${shelf.map((CD, index) => `
+        <div class="image-container" id="cd-image-container">
+          <img src="${CD.Image}" class="cd-image" onclick="showCDDetails('${escStr(CD.Album)}', '${escStr(CD.Artist)}', '${CD.Year}', '${escStr(CD.Genre)}', '${escStr(CD.Image)}')">
+        </div>
+        `).join('')}
+      </div>
+      
+    `}
+ <div id="info-popup">
+  <img id="popup-image" src="" alt="">
+  <button onclick="document.getElementById('info-popup').classList.remove('visible')" id="X">X</button>
+  <img src="img/dodecagon.png" class="popup-vinyl">
+  <div id="popup-text">
+    <h1 id="popup-title"></h1>
+    <a id="popup-link"><h2 id="popup-subtitle"></h2></a>
+    <p id="popup-paragraph-one"></p>
+  </div>
+</div>
+    `;
+}
+
+
+function showCDDetails(album, artist, year, genre, imageSrc) {
+  document.getElementById("popup-title").textContent = album+" ("+year+")";
+  document.getElementById("popup-subtitle").textContent = artist;
+  document.getElementById("popup-paragraph-one").textContent = genre;
+  document.getElementById("popup-image").src = imageSrc;
+  document.getElementById("info-popup").classList.add("visible");
+  // document.getElementById("popup-artist-link").href="cdshelf.html?artist="+artist
+  document.getElementById("popup-link").href='artistzoom.html?artist='+artist
+}
+
+
+async function main() {
+  let books;
+  try {
+    const res = await fetch("dat/album_list.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    books = await res.json();
+  } catch (err) {
+    document.body.innerHTML = `
+      <div style="max-width:600px;margin:4rem auto;font-family:monospace;color:#c0392b">
+        <strong>Could not load the album list JSON file (dat/album_list.json)</strong><br><br>
+        ${err.message}<br><br>
+      </div>`;
+    return;
+  }
+
+  renderCDshelf(books);
+}
+
+main();
+
+
+</script>

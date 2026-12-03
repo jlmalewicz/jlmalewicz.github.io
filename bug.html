@@ -20,12 +20,20 @@
 
 <script>
 function bugMultiplier() {
-
+// grab the bug container div
 const div = document.getElementById("BugDiv");
-const bug = document.createElement("img");
-bug.src = "img/cat/uhoh.png"
-div.append(bug);
+// check that we're not going overboard
+const countBug = div.querySelectorAll('img').length;
+if (countBug < 666) {
+    // set aside the bug
+    const initialBug = div.innerHTML;
+    // insert copy of bug set aside
+    div.insertAdjacentHTML('beforeend', initialBug);
+    // rinse and repeat
 }
+}
+
+
 
 function trickedYou() {
 const p = document.getElementById("uhoh");

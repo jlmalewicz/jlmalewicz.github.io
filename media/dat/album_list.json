@@ -1,0 +1,1832 @@
+[
+    {
+        "Artist": "ABBA",
+        "Album": "The Definitive Collection",
+        "Year": "2001",
+        "Genre": "europop / disco",
+        "Source": "CD (owned)",
+        "Image": "img/cds/ABBA - The Definitive Collection.jpg",
+        "Artist, sorted": "ABBA",
+        "Decade": 2000
+    },
+    {
+        "Artist": "ANOHNI and the Johnsons",
+        "Album": "I Am a Bird Now",
+        "Year": "2005",
+        "Genre": "chamber-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/ANOHNI and the Johnsons - I Am a Bird Now.jpg",
+        "Artist, sorted": "ANOHNI and the Johnsons",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Adele",
+        "Album": "19",
+        "Year": "2008",
+        "Genre": "pop / soul",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Adele - 19.jpg",
+        "Artist, sorted": "Adele",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Adele",
+        "Album": "21",
+        "Year": "2011",
+        "Genre": "pop / soul",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Adele - 21.jpg",
+        "Artist, sorted": "Adele",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Air",
+        "Album": "Moon Safari",
+        "Year": "1998",
+        "Genre": "electronica / space-pop / dream-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Air - Moon Safari.jpg",
+        "Artist, sorted": "Air",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Aphex Twin",
+        "Album": "Selected Ambient Works 85–92",
+        "Year": "1992",
+        "Genre": "electronic / ambient / idm / impressionism / jungle",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Aphex Twin - Selected Ambient Works 85–92.jpg",
+        "Artist, sorted": "Aphex Twin",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Aphex Twin",
+        "Album": "Selected Ambient Works, Volume II",
+        "Year": "1994",
+        "Genre": "electronic / ambient / idm / impressionism / jungle",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Aphex Twin - Selected Ambient Works, Volume II.jpg",
+        "Artist, sorted": "Aphex Twin",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Aphex Twin",
+        "Album": "Drukqs",
+        "Year": "2001",
+        "Genre": "electronic / ambient / idm / impressionism / jungle",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Aphex Twin - Drukqs.jpg",
+        "Artist, sorted": "Aphex Twin",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Bauhaus",
+        "Album": "The Sky’s Gone Out",
+        "Year": "1982",
+        "Genre": "gothic-rock / experimental",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Bauhaus - The Sky's Gone Out.jpg",
+        "Artist, sorted": "Bauhaus",
+        "Decade": 1980
+    },
+    {
+        "Artist": "The Beach Boys",
+        "Album": "Pet Sounds",
+        "Year": "1966",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Beach Boys - Pet Sounds.jpg",
+        "Artist, sorted": "Beach Boys, The",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Beirut",
+        "Album": "The Rip Tide",
+        "Year": "2011",
+        "Genre": "folk-rock / baroque-pop / indie-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Beirut - The Rip Tide.jpg",
+        "Artist, sorted": "Beirut",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Leonard Bernstein",
+        "Album": "Appalachian Spring Suite / Fanfare for the Common Man / El Salón México / Danzón Cubano",
+        "Year": "1982",
+        "Genre": "classical",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Leonard Bernstein - Appalachian Spring Suite  Fanfare for the Common Man  El Salón México  Danzón Cubano.jpg",
+        "Artist, sorted": "Bernstein, Leonard",
+        "Decade": 1980
+    },
+    {
+        "Artist": "The Beta Band",
+        "Album": "Hot Shots II",
+        "Year": "2001",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Beta Band - Hot Shots II.jpg",
+        "Artist, sorted": "Beta Band, The",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Björk",
+        "Album": "Debut",
+        "Year": "1993",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Björk - Debut.jpg",
+        "Artist, sorted": "Björk",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Björk",
+        "Album": "Post",
+        "Year": "1995",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Björk - Post.jpg",
+        "Artist, sorted": "Björk",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Björk",
+        "Album": "Homogenic",
+        "Year": "1997",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Björk - Homogenic.jpg",
+        "Artist, sorted": "Björk",
+        "Decade": 1990
+    },
+    {
+        "Artist": "The Black Keys",
+        "Album": "Brothers",
+        "Year": "2010",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Black Keys - Brothers.jpg",
+        "Artist, sorted": "Black Keys, The",
+        "Decade": 2010
+    },
+    {
+        "Artist": "James Blake",
+        "Album": "Assume Form",
+        "Year": "2019",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/James Blake - Assume Form.jpg",
+        "Artist, sorted": "Blake, James",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Blonde Redhead",
+        "Album": "Misery Is a Butterfly",
+        "Year": "2004",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Blonde Redhead - Misery Is a Butterfly.jpg",
+        "Artist, sorted": "Blonde Redhead",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Bonobo",
+        "Album": "Black Sands",
+        "Year": "2010",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Bonobo - Black Sands.jpg",
+        "Artist, sorted": "Bonobo",
+        "Decade": 2010
+    },
+    {
+        "Artist": "David Bowie",
+        "Album": "Hunky Dory",
+        "Year": "1971",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/David Bowie - Hunky Dory.jpg",
+        "Artist, sorted": "Bowie, David",
+        "Decade": 1970
+    },
+    {
+        "Artist": "David Bowie",
+        "Album": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+        "Year": "1972",
+        "Genre": "glam-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/David Bowie - The Rise and Fall of Ziggy Stardust and the Spiders From Mars.jpg",
+        "Artist, sorted": "Bowie, David",
+        "Decade": 1970
+    },
+    {
+        "Artist": "David Bowie",
+        "Album": "“Heroes”",
+        "Year": "1977",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/David Bowie - “Heroes”.jpg",
+        "Artist, sorted": "Bowie, David",
+        "Decade": 1970
+    },
+    {
+        "Artist": "David Bowie",
+        "Album": "Heathen",
+        "Year": "2002",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/David Bowie - Heathen.jpg",
+        "Artist, sorted": "Bowie, David",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Ane Brun",
+        "Album": "Rarities",
+        "Year": "2013",
+        "Genre": "alternative / neofolk / pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Ane Brun - Rarities.jpg",
+        "Artist, sorted": "Brun, Ane",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Jeff Buckley",
+        "Album": "Live at Sin-é",
+        "Year": "1993",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jeff Buckley - Live at Sin-é.jpg",
+        "Artist, sorted": "Buckley, Jeff",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Jeff Buckley",
+        "Album": "Grace",
+        "Year": "1994",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jeff Buckley - Grace.jpg",
+        "Artist, sorted": "Buckley, Jeff",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Jeff Buckley",
+        "Album": "You and I",
+        "Year": "2016",
+        "Genre": "folk / rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jeff Buckley - You and I.jpg",
+        "Artist, sorted": "Buckley, Jeff",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Jake Bugg",
+        "Album": "Jake Bugg",
+        "Year": "2012",
+        "Genre": "indie-folk / folk-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jake Bugg - Jake Bugg.jpg",
+        "Artist, sorted": "Bugg, Jake",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Kate Bush",
+        "Album": "The Dreaming",
+        "Year": "1982",
+        "Genre": "indie / alternative",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Kate Bush - The Dreaming.jpg",
+        "Artist, sorted": "Bush, Kate",
+        "Decade": 1980
+    },
+    {
+        "Artist": "C418",
+        "Album": "Minecraft – Volume Alpha",
+        "Year": "2011",
+        "Genre": "game soundtrack",
+        "Source": "Internet Archive",
+        "Image": "img/cds/C418 - Minecraft – Volume Alpha.jpg",
+        "Artist, sorted": "C418",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Anna Calvi",
+        "Album": "Hunter",
+        "Year": "2018",
+        "Genre": "art-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Anna Calvi - Hunter.jpg",
+        "Artist, sorted": "Calvi, Anna",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Can",
+        "Album": "Tago Mago",
+        "Year": "1971",
+        "Genre": "experimental rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Can - Tago Mago.jpg",
+        "Artist, sorted": "Can",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Can",
+        "Album": "Ege Bamyasi",
+        "Year": "1972",
+        "Genre": "none",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Can - Ege Bamyasi.jpg",
+        "Artist, sorted": "Can",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Cat Power",
+        "Album": "You Are Free",
+        "Year": "2003",
+        "Genre": "indie rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Cat Power - You Are Free.jpg",
+        "Artist, sorted": "Cat Power",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Nick Cave & the Bad Seeds",
+        "Album": "The Boatman’s Call",
+        "Year": "1997",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Nick Cave & the Bad Seeds - The Boatman's Call.jpg",
+        "Artist, sorted": "Cave, Nick & the Bad Seeds",
+        "Decade": 1990
+    },
+    {
+        "Artist": "The Clash",
+        "Album": "London Calling",
+        "Year": "1979",
+        "Genre": "reggae",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Clash - London Calling.jpg",
+        "Artist, sorted": "Clash, The",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Benjamin Clementine",
+        "Album": "At Least for Now",
+        "Year": "2014",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Benjamin Clementine - At Least for Now.jpg",
+        "Artist, sorted": "Clementine, Benjamin",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Benjamin Clementine",
+        "Album": "Glorious You",
+        "Year": "2014",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Benjamin Clementine - Glorious You.jpg",
+        "Artist, sorted": "Clementine, Benjamin",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Van Cliburn",
+        "Album": "Tchaikovsky: Piano Concerto no. 1 / Rachmaninoff: Piano Concerto no. 2",
+        "Year": "1993",
+        "Genre": "classical",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Van Cliburn - Tchaikovsky Piano Concerto no. 1  Rachmaninoff Piano Concerto no. 2.jpg",
+        "Artist, sorted": "Cliburn, Van",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Leonard Cohen",
+        "Album": "Songs of Love and Hate",
+        "Year": "1971",
+        "Genre": "folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Leonard Cohen - Songs of Love and Hate.jpg",
+        "Artist, sorted": "Cohen, Leonard",
+        "Decade": 1970
+    },
+    {
+        "Artist": "John Coltrane",
+        "Album": "Blue Train",
+        "Year": "1958",
+        "Genre": "avant-garde jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/John Coltrane - Blue Train.jpg",
+        "Artist, sorted": "Coltrane, John",
+        "Decade": 1950
+    },
+    {
+        "Artist": "John Coltrane",
+        "Album": "A Love Supreme",
+        "Year": "1965",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/John Coltrane - A Love Supreme.jpg",
+        "Artist, sorted": "Coltrane, John",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Karen Dalton",
+        "Album": "In My Own Time (50th Anniversary Edition)",
+        "Year": "1971",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Karen Dalton - In My Own Time (50th Anniversary Edition).jpg",
+        "Artist, sorted": "Dalton, Karen",
+        "Decade": 1970
+    },
+    {
+        "Artist": "The Dave Brubeck Quartet",
+        "Album": "Time Out",
+        "Year": "1959",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Dave Brubeck Quartet - Time Out.jpg",
+        "Artist, sorted": "Dave Brubeck Quartet, The",
+        "Decade": 1950
+    },
+    {
+        "Artist": "Miles Davis",
+        "Album": "’Round About Midnight",
+        "Year": "1957",
+        "Genre": "bebop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Miles Davis - 'Round About Midnight.jpg",
+        "Artist, sorted": "Davis, Miles",
+        "Decade": 1950
+    },
+    {
+        "Artist": "Miles Davis",
+        "Album": "Porgy and Bess",
+        "Year": "1958",
+        "Genre": "bebop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Miles Davis - Porgy and Bess.jpg",
+        "Artist, sorted": "Davis, Miles",
+        "Decade": 1950
+    },
+    {
+        "Artist": "Miles Davis",
+        "Album": "Kind of Blue",
+        "Year": "1959",
+        "Genre": "bebop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Miles Davis - Kind of Blue.jpg",
+        "Artist, sorted": "Davis, Miles",
+        "Decade": 1950
+    },
+    {
+        "Artist": "Melanie De Biasio",
+        "Album": "No Deal",
+        "Year": "2013",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Melanie De Biasio - No Deal.jpg",
+        "Artist, sorted": "De Biasio, Melanie",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Deerhunter",
+        "Album": "Fading Frontier",
+        "Year": "2015",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Deerhunter - Fading Frontier.jpg",
+        "Artist, sorted": "Deerhunter",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Disclosure",
+        "Album": "Settle",
+        "Year": "2013",
+        "Genre": "house",
+        "Source": "idk check",
+        "Image": "img/cds/Disclosure - Settle.jpg",
+        "Artist, sorted": "Disclosure",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Nick Drake",
+        "Album": "Five Leaves Left",
+        "Year": "1969",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Nick Drake - Five Leaves Left.jpg",
+        "Artist, sorted": "Drake, Nick",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Bob Dylan",
+        "Album": "Highway 61 Revisited",
+        "Year": "1965",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Bob Dylan - Highway 61 Revisited.jpg",
+        "Artist, sorted": "Dylan, Bob",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Bob Dylan",
+        "Album": "Nashville Skyline",
+        "Year": "1969",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Bob Dylan - Nashville Skyline.jpg",
+        "Artist, sorted": "Dylan, Bob",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Eno",
+        "Album": "Another Green World",
+        "Year": "1975",
+        "Genre": "ambient",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Eno - Another Green World.jpg",
+        "Artist, sorted": "Eno",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Enya",
+        "Album": "Shepherd Moons",
+        "Year": "1991",
+        "Genre": "ambient",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Enya - Shepherd Moons.jpg",
+        "Artist, sorted": "Enya",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Sharon Van Etten",
+        "Album": "Remind Me Tomorrow",
+        "Year": "2019",
+        "Genre": "indie folk / alt-folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sharon Van Etten - Remind Me Tomorrow.jpg",
+        "Artist, sorted": "Etten, Sharon Van",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Fatboy Slim",
+        "Album": "You’ve Come a Long Way, Baby",
+        "Year": "1998",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Fatboy Slim - You've Come a Long Way, Baby.jpg",
+        "Artist, sorted": "Fatboy Slim",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Feist",
+        "Album": "The Reminder",
+        "Year": "2007",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Feist - The Reminder.jpg",
+        "Artist, sorted": "Feist",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Fishmans",
+        "Album": "Long Season",
+        "Year": "1996",
+        "Genre": "progressive pop",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Fishmans - Long Season.jpg",
+        "Artist, sorted": "Fishmans",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Fishmans",
+        "Album": "98.12.28 男達の別れ",
+        "Year": "1999",
+        "Genre": "dream pop",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Fishmans - 98.12.28 男達の別れ.jpg",
+        "Artist, sorted": "Fishmans",
+        "Decade": 1990
+    },
+    {
+        "Artist": "The Flaming Lips",
+        "Album": "Yoshimi Battles the Pink Robots",
+        "Year": "2002",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Flaming Lips - Yoshimi Battles the Pink Robots.jpg",
+        "Artist, sorted": "Flaming Lips, The",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Aretha Franklin",
+        "Album": "The Very Best of Aretha Franklin: The ’60s",
+        "Year": "1994",
+        "Genre": "soul",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Aretha Franklin - The Very Best of Aretha Franklin The '60s.jpg",
+        "Artist, sorted": "Franklin, Aretha",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Mort Garson",
+        "Album": "Mother Earth's Plantasia",
+        "Year": "1976",
+        "Genre": "electronic",
+        "Source": "Internet Archive / Vinyl",
+        "Image": "img/cds/Mort Garson - Mother Earth's Plantasia.jpg",
+        "Artist, sorted": "Garson, Mort",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Mort Garson",
+        "Album": "Plantasia at The Garfield Park Conservatory (2019-09-26)",
+        "Year": "2019",
+        "Genre": "live",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Mort Garson - Plantasia at The Garfield Park Conservatory (2019-09-26).jpg",
+        "Artist, sorted": "Garson, Mort",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Beth Gibbons & Rustin Man",
+        "Album": "Out of Season",
+        "Year": "2002",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Beth Gibbons & Rustin Man - Out of Season.jpg",
+        "Artist, sorted": "Gibbons, Beth & Rustin Man",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Godspeed You Black Emperor!",
+        "Album": "Lift Yr. Skinny Fists Like Antennas to Heaven!",
+        "Year": "2000",
+        "Genre": "post-rock",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Godspeed You Black Emperor! - Lift Yr. Skinny Fists Like Antennas to Heaven!.jpg",
+        "Artist, sorted": "Godspeed You Black Emperor!",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Goldfrapp",
+        "Album": "Felt Mountain",
+        "Year": "2000",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Goldfrapp - Felt Mountain.jpg",
+        "Artist, sorted": "Goldfrapp",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Goldfrapp",
+        "Album": "Silver Eye",
+        "Year": "2017",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Goldfrapp - Silver Eye.jpg",
+        "Artist, sorted": "Goldfrapp",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Grizzly Bear",
+        "Album": "Veckatimest",
+        "Year": "2009",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Grizzly Bear - Veckatimest.jpg",
+        "Artist, sorted": "Grizzly Bear",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Grouper",
+        "Album": "A I A : Alien Observer",
+        "Year": "2011",
+        "Genre": "ambient",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Grouper - A I A  Alien Observer.jpg",
+        "Artist, sorted": "Grouper",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Joe Hisaishi",
+        "Album": "Princess Mononoke Original Soundtrack",
+        "Year": "1997",
+        "Genre": "none",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Joe Hisaishi - Princess Mononoke Original Soundtrack.jpg",
+        "Artist, sorted": "Hisaishi, Joe",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Julia Holter",
+        "Album": "Have You in My Wilderness",
+        "Year": "2015",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Julia Holter - Have You in My Wilderness.jpg",
+        "Artist, sorted": "Holter, Julia",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Julia Holter",
+        "Album": "Something in the Room She Moves",
+        "Year": "2024",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Julia Holter - Something in the Room She Moves.jpg",
+        "Artist, sorted": "Holter, Julia",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Neutral Milk Hotel",
+        "Album": "In the Aeroplane Over the Sea",
+        "Year": "1998",
+        "Genre": "none",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Neutral Milk Hotel - In the Aeroplane Over the Sea.jpg",
+        "Artist, sorted": "Hotel, Neutral Milk",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Beach House",
+        "Album": "7",
+        "Year": "2018",
+        "Genre": "dream-pop / shoegaze / psychedelic-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Beach House - 7.jpg",
+        "Artist, sorted": "House, Beach",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Bon Iver",
+        "Album": "22, a Million",
+        "Year": "2016",
+        "Genre": "indie folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Bon Iver - 22, a Million.jpg",
+        "Artist, sorted": "Iver, Bon",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Jean Michel Jarre",
+        "Album": "Oxygène",
+        "Year": "1976",
+        "Genre": "ambient",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jean Michel Jarre - Oxygène.jpg",
+        "Artist, sorted": "Jarre, Jean Michel",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Jean Michel Jarre",
+        "Album": "Équinoxe",
+        "Year": "1978",
+        "Genre": "experimental / ambient / synth-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jean Michel Jarre - Équinoxe.jpg",
+        "Artist, sorted": "Jarre, Jean Michel",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Jefferson Airplane",
+        "Album": "Surrealistic Pillow",
+        "Year": "1967",
+        "Genre": "psychedelic-rock / folk-rock / acid-rock / blues-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Jefferson Airplane - Surrealistic Pillow.jpg",
+        "Artist, sorted": "Jefferson Airplane",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Tobias Jesso Jr.",
+        "Album": "Goon",
+        "Year": "2015",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Tobias Jesso Jr. - Goon.jpg",
+        "Artist, sorted": "Jesso, Tobias (Jr.)",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Glenn Jones",
+        "Album": "The Wanting",
+        "Year": "2011",
+        "Genre": "folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Glenn Jones - The Wanting.jpg",
+        "Artist, sorted": "Jones, Glenn",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Janis Joplin",
+        "Album": "The Pearl Sessions",
+        "Year": "2012",
+        "Genre": "rock / pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Janis Joplin - The Pearl Sessions.jpg",
+        "Artist, sorted": "Joplin, Janis",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Joy Division",
+        "Album": "Unknown Pleasures",
+        "Year": "1979",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Joy Division - Unknown Pleasures.jpg",
+        "Artist, sorted": "Joy Division",
+        "Decade": 1970
+    },
+    {
+        "Artist": "King Crimson",
+        "Album": "In the Court of the Crimson King",
+        "Year": "1969",
+        "Genre": "prog rock",
+        "Source": "Internet Archive / Vinyl",
+        "Image": "img/cds/King Crimson - In the Court of the Crimson King.jpg",
+        "Artist, sorted": "King Crimson",
+        "Decade": 1960
+    },
+    {
+        "Artist": "The La’s",
+        "Album": "The La’s",
+        "Year": "1990",
+        "Genre": "none",
+        "Source": "idk check",
+        "Image": "img/cds/The La's - The La's.jpg",
+        "Artist, sorted": "La's, The",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Christopher Larkin",
+        "Album": "Hollow Knight: Original Soundtrack",
+        "Year": "2017",
+        "Genre": "none",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Christopher Larkin - Hollow Knight Original Soundtrack.jpg",
+        "Artist, sorted": "Larkin, Christopher",
+        "Decade": 2010
+    },
+    {
+        "Artist": "The Last Dinner Party",
+        "Album": "Prelude to Ecstasy",
+        "Year": "2024",
+        "Genre": "indie rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Last Dinner Party - Prelude to Ecstasy.jpg",
+        "Artist, sorted": "Last Dinner Party, The",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Led Zeppelin",
+        "Album": "Led Zeppelin IV",
+        "Year": "1971",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Led Zeppelin - Led Zeppelin IV.jpg",
+        "Artist, sorted": "Led Zeppelin",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Led Zeppelin",
+        "Album": "Houses of the Holy",
+        "Year": "1973",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Led Zeppelin - Houses of the Holy.jpg",
+        "Artist, sorted": "Led Zeppelin",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Adrianne Lenker",
+        "Album": "instrumentals",
+        "Year": "2020",
+        "Genre": "folk / lo-fi / instrumental",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Adrianne Lenker - instrumentals.jpg",
+        "Artist, sorted": "Lenker, Adrianne",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Adrianne Lenker",
+        "Album": "songs",
+        "Year": "2020",
+        "Genre": "folk / lo-fi",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Adrianne Lenker - songs.jpg",
+        "Artist, sorted": "Lenker, Adrianne",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Low",
+        "Album": "Double Negative",
+        "Year": "2018",
+        "Genre": "electro / ambient / noise / experimental / post-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Low - Double Negative.jpg",
+        "Artist, sorted": "Low",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Fleetwood Mac",
+        "Album": "Rumours",
+        "Year": "1977",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Fleetwood Mac - Rumours.jpg",
+        "Artist, sorted": "Mac, Fleetwood",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Massive Attack",
+        "Album": "Mezzanine",
+        "Year": "1998",
+        "Genre": "trip-hop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Massive Attack - Mezzanine.jpg",
+        "Artist, sorted": "Massive Attack",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Metronomy",
+        "Album": "Summer 08",
+        "Year": "2016",
+        "Genre": "electronic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Metronomy - Summer 08.jpg",
+        "Artist, sorted": "Metronomy",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Midlake",
+        "Album": "The Trials of Van Occupanther",
+        "Year": "2006",
+        "Genre": "folk rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Midlake - The Trials of Van Occupanther.jpg",
+        "Artist, sorted": "Midlake",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Mitski",
+        "Album": "Nothing’s About to Happen to Me",
+        "Year": "2026",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Mitski - Nothing's About to Happen to Me.jpg",
+        "Artist, sorted": "Mitski",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Mogwai",
+        "Album": "Les Revenants",
+        "Year": "2013",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Mogwai - Les Revenants.jpg",
+        "Artist, sorted": "Mogwai",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Thelonious Monk",
+        "Album": "The Composer",
+        "Year": "1988",
+        "Genre": "jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Thelonious Monk - The Composer.jpg",
+        "Artist, sorted": "Monk, Thelonious",
+        "Decade": 1980
+    },
+    {
+        "Artist": "Morrissey",
+        "Album": "Viva Hate",
+        "Year": "1988",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Morrissey - Viva Hate.jpg",
+        "Artist, sorted": "Morrissey",
+        "Decade": 1980
+    },
+    {
+        "Artist": "Modest Mouse",
+        "Album": "This Is a Long Drive for Someone With Nothing to Think About",
+        "Year": "1996",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Modest Mouse - This Is a Long Drive for Someone With Nothing to Think About.jpg",
+        "Artist, sorted": "Mouse, Modest",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Muse",
+        "Album": "Black Holes and Revelations",
+        "Year": "2006",
+        "Genre": "instrumental",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Muse - Black Holes and Revelations.jpg",
+        "Artist, sorted": "Muse",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Nine Inch Nails",
+        "Album": "Ghosts V: Together",
+        "Year": "2020",
+        "Genre": "ambient",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Nine Inch Nails - Ghosts V Together.jpg",
+        "Artist, sorted": "Nails, Nine Inch",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Nirvana",
+        "Album": "Nevermind",
+        "Year": "1991",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Nirvana - Nevermind.jpg",
+        "Artist, sorted": "Nirvana",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Agnes Obel",
+        "Album": "Aventine",
+        "Year": "2013",
+        "Genre": "folk / classical pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Agnes Obel - Aventine.jpg",
+        "Artist, sorted": "Obel, Agnes",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Agnes Obel",
+        "Album": "Citizen of Glass",
+        "Year": "2016",
+        "Genre": "folk / classical-pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Agnes Obel - Citizen of Glass.jpg",
+        "Artist, sorted": "Obel, Agnes",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Panda Bear",
+        "Album": "Sinister Grift",
+        "Year": "2025",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Panda Bear - Sinister Grift.jpg",
+        "Artist, sorted": "Panda Bear",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Pink Floyd",
+        "Album": "Wish You Were Here",
+        "Year": "1975",
+        "Genre": "ambient",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Pink Floyd - Wish You Were Here.jpg",
+        "Artist, sorted": "Pink Floyd",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Pink Floyd",
+        "Album": "The Wall",
+        "Year": "1979",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Pink Floyd - The Wall.jpg",
+        "Artist, sorted": "Pink Floyd",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Portishead",
+        "Album": "Dummy",
+        "Year": "1994",
+        "Genre": "trip-hop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Portishead - Dummy.jpg",
+        "Artist, sorted": "Portishead",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Pretenders",
+        "Album": "Pretenders",
+        "Year": "1979",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Pretenders - Pretenders.jpg",
+        "Artist, sorted": "Pretenders",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Propellerheads",
+        "Album": "Decksandrumsandrockandroll",
+        "Year": "1998",
+        "Genre": "big beat",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Propellerheads - Decksandrumsandrockandroll.jpg",
+        "Artist, sorted": "Propellerheads",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Pulp",
+        "Album": "More",
+        "Year": "2025",
+        "Genre": "indie",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Pulp - More.jpg",
+        "Artist, sorted": "Pulp",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Daft Punk",
+        "Album": "Discovery",
+        "Year": "2001",
+        "Genre": "electro / dance / french house / nu-disco",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Daft Punk - Discovery.jpg",
+        "Artist, sorted": "Punk, Daft",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Daft Punk",
+        "Album": "Random Access Memories",
+        "Year": "2013",
+        "Genre": "electronic / pop / disco / funk",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Daft Punk - Random Access Memories.jpg",
+        "Artist, sorted": "Punk, Daft",
+        "Decade": 2010
+    },
+    {
+        "Artist": "R.E.M.",
+        "Album": "Automatic for the People",
+        "Year": "1992",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/R.E.M. - Automatic for the People.jpg",
+        "Artist, sorted": "R.E.M.",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Radiohead",
+        "Album": "The Bends",
+        "Year": "1994",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Radiohead - The Bends.jpg",
+        "Artist, sorted": "Radiohead",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Radiohead",
+        "Album": "OK Computer: OKNOTOK 1997 2017",
+        "Year": "1997",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Radiohead - OK Computer OKNOTOK 1997 2017.jpg",
+        "Artist, sorted": "Radiohead",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Radiohead",
+        "Album": "Kid A",
+        "Year": "2000",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Radiohead - Kid A.jpg",
+        "Artist, sorted": "Radiohead",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Radiohead",
+        "Album": "A Moon Shaped Pool",
+        "Year": "2016",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Radiohead - A Moon Shaped Pool.jpg",
+        "Artist, sorted": "Radiohead",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Steve Reich",
+        "Album": "Works 1965-1995",
+        "Year": "2005",
+        "Genre": "classical",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Steve Reich - Works 1965-1995.jpg",
+        "Artist, sorted": "Reich, Steve",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Trent Reznor and Atticus Ross",
+        "Album": "Gone Girl: Soundtrack From the Motion Picture",
+        "Year": "2014",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Trent Reznor and Atticus Ross - Gone Girl Soundtrack From the Motion Picture.jpg",
+        "Artist, sorted": "Reznor, Trent and Atticus Ross",
+        "Decade": 2010
+    },
+    {
+        "Artist": "The Rolling Stones",
+        "Album": "Let It Bleed",
+        "Year": "1969",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Rolling Stones - Let It Bleed.jpg",
+        "Artist, sorted": "Rolling Stones, The",
+        "Decade": 1960
+    },
+    {
+        "Artist": "The Rolling Stones",
+        "Album": "Flashpoint",
+        "Year": "1991",
+        "Genre": "blues rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Rolling Stones - Flashpoint.jpg",
+        "Artist, sorted": "Rolling Stones, The",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Röyksopp",
+        "Album": "Melody A.M.",
+        "Year": "2001",
+        "Genre": "downtempo",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Röyksopp - Melody A.M..jpg",
+        "Artist, sorted": "Röyksopp",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Shiro Sagisu",
+        "Album": "Neon Genesis Evangelion = 新世紀福音戰士 Vol.1",
+        "Year": "1996",
+        "Genre": "stage & screen",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Shiro Sagisu - Neon Genesis Evangelion = 新世紀福音戰士 Vol.1.jpg",
+        "Artist, sorted": "Sagisu, Shiro",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Gil Scott‐Heron",
+        "Album": "I’m New Here",
+        "Year": "2010",
+        "Genre": "contemporary jazz",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Gil Scott‐Heron - I'm New Here.jpg",
+        "Artist, sorted": "Scott‐Heron, Gil",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Seatbelts",
+        "Album": "COWBOY BEBOP: Original Motion Picture Soundtrack",
+        "Year": "1998",
+        "Genre": "hard bop",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Seatbelts - COWBOY BEBOP Original Motion Picture Soundtrack.jpg",
+        "Artist, sorted": "Seatbelts",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Sigur Rós",
+        "Album": "Ágætis byrjun",
+        "Year": "1999",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sigur Rós - Ágætis byrjun.jpg",
+        "Artist, sorted": "Sigur Rós",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Sigur Rós",
+        "Album": "Hvarf‐Heim",
+        "Year": "2007",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sigur Rós - Hvarf‐Heim.jpg",
+        "Artist, sorted": "Sigur Rós",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Simon & Garfunkel",
+        "Album": "The Best of Simon & Garfunkel",
+        "Year": "1999",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Simon & Garfunkel - The Best of Simon & Garfunkel.jpg",
+        "Artist, sorted": "Simon & Garfunkel",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Simon and Garfunkel",
+        "Album": "Bridge Over Troubled Water",
+        "Year": "1970",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Simon and Garfunkel - Bridge Over Troubled Water.jpg",
+        "Artist, sorted": "Simon and Garfunkel",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Nina Simone",
+        "Album": "I Put a Spell on You",
+        "Year": "1965",
+        "Genre": "soul",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Nina Simone - I Put a Spell on You.jpg",
+        "Artist, sorted": "Simone, Nina",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Slint",
+        "Album": "Spiderland",
+        "Year": "1991",
+        "Genre": "post-rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Slint - Spiderland.jpg",
+        "Artist, sorted": "Slint",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Slowdive",
+        "Album": "Slowdive",
+        "Year": "2017",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Slowdive - Slowdive.jpg",
+        "Artist, sorted": "Slowdive",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Elliott Smith",
+        "Album": "Elliott Smith",
+        "Year": "1995",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Elliott Smith - Elliott Smith.jpg",
+        "Artist, sorted": "Smith, Elliott",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Elliott Smith",
+        "Album": "Either/Or: Expanded Edition",
+        "Year": "1997",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Elliott Smith - EitherOr Expanded Edition.jpg",
+        "Artist, sorted": "Smith, Elliott",
+        "Decade": 1990
+    },
+    {
+        "Artist": "Patti Smith",
+        "Album": "Horses",
+        "Year": "1975",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Patti Smith - Horses.jpg",
+        "Artist, sorted": "Smith, Patti",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Patti Smith",
+        "Album": "Twelve",
+        "Year": "2007",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Patti Smith - Twelve.jpg",
+        "Artist, sorted": "Smith, Patti",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Patti Smith",
+        "Album": "Outside Society",
+        "Year": "2011",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Patti Smith - Outside Society.jpg",
+        "Artist, sorted": "Smith, Patti",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Patti Smith Group",
+        "Album": "Easter",
+        "Year": "1978",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Patti Smith Group - Easter.jpg",
+        "Artist, sorted": "Smith, Patti (Group)",
+        "Decade": 1970
+    },
+    {
+        "Artist": "The Smiths",
+        "Album": "The Queen Is Dead",
+        "Year": "1986",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Smiths - The Queen Is Dead.jpg",
+        "Artist, sorted": "Smiths, The",
+        "Decade": 1980
+    },
+    {
+        "Artist": "Spiritualized",
+        "Album": "Ladies and Gentlemen We Are Floating in Space",
+        "Year": "1997",
+        "Genre": "none",
+        "Source": "idk check",
+        "Image": "img/cds/Spiritualized - Ladies and Gentlemen We Are Floating in Space.jpg",
+        "Artist, sorted": "Spiritualized",
+        "Decade": 1990
+    },
+    {
+        "Artist": "St. Paul & The Broken Bones",
+        "Album": "Half the City",
+        "Year": "2014",
+        "Genre": "funk / soul",
+        "Source": "CD (owned)",
+        "Image": "img/cds/St. Paul & The Broken Bones - Half the City.jpg",
+        "Artist, sorted": "St. Paul & The Broken Bones",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Jack Stauber",
+        "Album": "Pop Food",
+        "Year": "2017",
+        "Genre": "indie pop",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Jack Stauber - Pop Food.jpg",
+        "Artist, sorted": "Stauber, Jack",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Sufjan Stevens",
+        "Album": "Come on Feel the Illinoise",
+        "Year": "2005",
+        "Genre": "indie folk / chamber folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sufjan Stevens - Come on Feel the Illinoise.jpg",
+        "Artist, sorted": "Stevens, Sufjan",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Sufjan Stevens",
+        "Album": "The Age of Adz",
+        "Year": "2010",
+        "Genre": "electronica / synth-pop / art-pop / folktronica / electroacoustic",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sufjan Stevens - The Age of Adz.jpg",
+        "Artist, sorted": "Stevens, Sufjan",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Sufjan Stevens",
+        "Album": "Carrie & Lowell",
+        "Year": "2015",
+        "Genre": "indie-folk / lo-fi",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sufjan Stevens - Carrie & Lowell.jpg",
+        "Artist, sorted": "Stevens, Sufjan",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Sufjan Stevens",
+        "Album": "Carrie & Lowell [Disc 2] [10th Anniversary Edition]",
+        "Year": "2015",
+        "Genre": "indie-folk / lo-fi",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sufjan Stevens - Carrie & Lowell [Disc 2] [10th Anniversary Edition].jpg",
+        "Artist, sorted": "Stevens, Sufjan",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Sufjan Stevens",
+        "Album": "Javelin",
+        "Year": "2023",
+        "Genre": "indie-folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sufjan Stevens - Javelin.jpg",
+        "Artist, sorted": "Stevens, Sufjan",
+        "Decade": 2020
+    },
+    {
+        "Artist": "Sun Kil Moon",
+        "Album": "Ghosts of the Great Highway",
+        "Year": "2003",
+        "Genre": "rock / pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sun Kil Moon - Ghosts of the Great Highway.jpg",
+        "Artist, sorted": "Sun Kil Moon",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Sun Kil Moon",
+        "Album": "Universal Themes",
+        "Year": "2015",
+        "Genre": "folk rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Sun Kil Moon - Universal Themes.jpg",
+        "Artist, sorted": "Sun Kil Moon",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Masayoshi Takanaka",
+        "Album": "Seychelles",
+        "Year": "1976",
+        "Genre": "jazz fusion",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Masayoshi Takanaka - Seychelles.jpg",
+        "Artist, sorted": "Takanaka, Masayoshi",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Masayoshi Takanaka",
+        "Album": "All Of Me",
+        "Year": "1979",
+        "Genre": "jazz fusion",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Masayoshi Takanaka - All Of Me.jpg",
+        "Artist, sorted": "Takanaka, Masayoshi",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Talking Heads",
+        "Album": "Stop Making Sense",
+        "Year": "1984",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Talking Heads - Stop Making Sense.jpg",
+        "Artist, sorted": "Talking Heads",
+        "Decade": 1980
+    },
+    {
+        "Artist": "Tame Impala",
+        "Album": "Lonerism",
+        "Year": "2012",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Tame Impala - Lonerism.jpg",
+        "Artist, sorted": "Tame Impala",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Television",
+        "Album": "Marquee Moon",
+        "Year": "1977",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Television - Marquee Moon.jpg",
+        "Artist, sorted": "Television",
+        "Decade": 1970
+    },
+    {
+        "Artist": "The Ting Tings",
+        "Album": "We Started Nothing",
+        "Year": "2008",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Ting Tings - We Started Nothing.jpg",
+        "Artist, sorted": "Ting Tings, The",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Cocteau Twins",
+        "Album": "Heaven or Las Vegas",
+        "Year": "1990",
+        "Genre": "none",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Cocteau Twins - Heaven or Las Vegas.jpg",
+        "Artist, sorted": "Twins, Cocteau",
+        "Decade": 1990
+    },
+    {
+        "Artist": "U.S. Girls",
+        "Album": "In a Poem Unlimited",
+        "Year": "2018",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/U.S. Girls - In a Poem Unlimited.jpg",
+        "Artist, sorted": "U.S. Girls",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Vangelis",
+        "Album": "Blade Runner",
+        "Year": "1993",
+        "Genre": "electronic",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Vangelis - Blade Runner.jpg",
+        "Artist, sorted": "Vangelis",
+        "Decade": 1990
+    },
+    {
+        "Artist": "The Velvet Underground & Nico",
+        "Album": "The Velvet Underground & Nico",
+        "Year": "1967",
+        "Genre": "rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/The Velvet Underground & Nico - The Velvet Underground & Nico.jpg",
+        "Artist, sorted": "Velvet Underground & Nico, The",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Violent Femmes",
+        "Album": "Violent Femmes",
+        "Year": "1983",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Violent Femmes - Violent Femmes.jpg",
+        "Artist, sorted": "Violent Femmes",
+        "Decade": 1980
+    },
+    {
+        "Artist": "Scott Walker",
+        "Album": "Scott",
+        "Year": "1967",
+        "Genre": "baroque pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Scott Walker - Scott.jpg",
+        "Artist, sorted": "Walker, Scott",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Scott Walker",
+        "Album": "Scott 2",
+        "Year": "1968",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Scott Walker - Scott 2.jpg",
+        "Artist, sorted": "Walker, Scott",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Scott Walker",
+        "Album": "Scott 3",
+        "Year": "1969",
+        "Genre": "folk / rock",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Scott Walker - Scott 3.jpg",
+        "Artist, sorted": "Walker, Scott",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Scott Walker",
+        "Album": "Scott 4",
+        "Year": "1969",
+        "Genre": "baroque pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Scott Walker - Scott 4.jpg",
+        "Artist, sorted": "Walker, Scott",
+        "Decade": 1960
+    },
+    {
+        "Artist": "Scott Walker",
+        "Album": "’Til the Band Comes In",
+        "Year": "1970",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Scott Walker - 'Til the Band Comes In.jpg",
+        "Artist, sorted": "Walker, Scott",
+        "Decade": 1970
+    },
+    {
+        "Artist": "Flotation Toy Warning",
+        "Album": "Bluffer's Guide to the Flight Deck",
+        "Year": "2004",
+        "Genre": "indie rock / space rock / chamber pop",
+        "Source": "Internet Archive",
+        "Image": "img/cds/Flotation Toy Warning - Bluffer's Guide to the Flight Deck.jpg",
+        "Artist, sorted": "Warning, Flotation Toy",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Waxahatchee",
+        "Album": "Great Thunder",
+        "Year": "2018",
+        "Genre": "indie",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Waxahatchee - Great Thunder.jpg",
+        "Artist, sorted": "Waxahatchee",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Weyes Blood",
+        "Album": "Titanic Rising",
+        "Year": "2019",
+        "Genre": "chamber folk",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Weyes Blood - Titanic Rising.jpg",
+        "Artist, sorted": "Weyes Blood",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Wilco",
+        "Album": "Yankee Hotel Foxtrot",
+        "Year": "2002",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Wilco - Yankee Hotel Foxtrot.jpg",
+        "Artist, sorted": "Wilco",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Amy Winehouse",
+        "Album": "Back to Black",
+        "Year": "2006",
+        "Genre": "blues / r&b",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Amy Winehouse - Back to Black.jpg",
+        "Artist, sorted": "Winehouse, Amy",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Amy Winehouse",
+        "Album": "Lioness: Hidden Treasures",
+        "Year": "2011",
+        "Genre": "blues / r&b",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Amy Winehouse - Lioness Hidden Treasures.jpg",
+        "Artist, sorted": "Winehouse, Amy",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Thom Yorke",
+        "Album": "ANIMA",
+        "Year": "2019",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Thom Yorke - ANIMA.jpg",
+        "Artist, sorted": "Yorke, Thom",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Louie Zong",
+        "Album": "Greenhouse",
+        "Year": "2019",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Louie Zong - Greenhouse.jpg",
+        "Artist, sorted": "Zong, Louie",
+        "Decade": 2010
+    },
+    {
+        "Artist": "alt-J",
+        "Album": "An Awesome Wave",
+        "Year": "2012",
+        "Genre": "indie-rock / alt-pop / folktronica",
+        "Source": "Internet Archive",
+        "Image": "img/cds/alt-J - An Awesome Wave.jpg",
+        "Artist, sorted": "alt-J",
+        "Decade": 2010
+    },
+    {
+        "Artist": "François de Roubaix",
+        "Album": "Les Aventuriers / Le Samouraï",
+        "Year": "2005",
+        "Genre": "films / games",
+        "Source": "Internet Archive",
+        "Image": "img/cds/François de Roubaix - Les Aventuriers  Le Samouraï.jpg",
+        "Artist, sorted": "de Roubaix, François",
+        "Decade": 2000
+    },
+    {
+        "Artist": "Zaho de Sagazan",
+        "Album": "La Symphonie des éclairs (Le Dernier des voyages)",
+        "Year": "2023",
+        "Genre": "pop music",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Zaho de Sagazan - La Symphonie des éclairs (Le Dernier des voyages).jpg",
+        "Artist, sorted": "de Sagazan, Zaho",
+        "Decade": 2020
+    },
+    {
+        "Artist": "FKA twigs",
+        "Album": "LP1",
+        "Year": "2014",
+        "Genre": "pop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/FKA twigs - LP1.jpg",
+        "Artist, sorted": "twigs, FKA",
+        "Decade": 2010
+    },
+    {
+        "Artist": "FKA twigs",
+        "Album": "MAGDALENE",
+        "Year": "2019",
+        "Genre": "none",
+        "Source": "CD (owned)",
+        "Image": "img/cds/FKA twigs - MAGDALENE.jpg",
+        "Artist, sorted": "twigs, FKA",
+        "Decade": 2010
+    },
+    {
+        "Artist": "Charli xcx",
+        "Album": "Brat and it’s completely different but also still brat",
+        "Year": "2024",
+        "Genre": "dance / electronic / synthpop / hyperpop",
+        "Source": "CD (owned)",
+        "Image": "img/cds/Charli xcx - Brat and it's completely different but also still brat.jpg",
+        "Artist, sorted": "xcx, Charli",
+        "Decade": 2020
+    }
+]
